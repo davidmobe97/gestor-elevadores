@@ -22,8 +22,8 @@ internal static class DatosDemo
         mb.Entity<Elevador>().HasData(
             new Elevador { Id = 1, ClienteId = 1, Marca = "Königstein", Modelo = "KN-2C40", NumeroSerie = "DEMO-0001", Tipo = TipoElevador.DosColumnas, CapacidadKg = 4000, FechaInstalacion = new DateOnly(2024, 3, 10) },
             new Elevador { Id = 2, ClienteId = 1, Marca = "Königstein", Modelo = "KN-T30", NumeroSerie = "DEMO-0002", Tipo = TipoElevador.Tijera, CapacidadKg = 3000, FechaInstalacion = new DateOnly(2025, 6, 2) },
-            new Elevador { Id = 3, ClienteId = 2, Marca = "Cascos", Modelo = "C-4C50", NumeroSerie = "DEMO-0003", Tipo = TipoElevador.CuatroColumnas, CapacidadKg = 5000, FechaInstalacion = new DateOnly(2023, 11, 20) },
-            new Elevador { Id = 4, ClienteId = 3, Marca = "Cascos", Modelo = "C-P27", NumeroSerie = "DEMO-0004", Tipo = TipoElevador.Parking, CapacidadKg = 2700, FechaInstalacion = new DateOnly(2026, 2, 14) }
+            new Elevador { Id = 3, ClienteId = 2, Marca = "Königstein", Modelo = "KN-4C50", NumeroSerie = "DEMO-0003", Tipo = TipoElevador.CuatroColumnas, CapacidadKg = 5000, FechaInstalacion = new DateOnly(2023, 11, 20) },
+            new Elevador { Id = 4, ClienteId = 3, Marca = "Königstein", Modelo = "KN-P27", NumeroSerie = "DEMO-0004", Tipo = TipoElevador.Parking, CapacidadKg = 2700, FechaInstalacion = new DateOnly(2026, 2, 14) }
         );
 
         mb.Entity<Revision>().HasData(

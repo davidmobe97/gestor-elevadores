@@ -177,8 +177,8 @@ namespace GestorElevadores.Api.Data.Migrations
                             CapacidadKg = 5000,
                             ClienteId = 2,
                             FechaInstalacion = new DateOnly(2023, 11, 20),
-                            Marca = "Cascos",
-                            Modelo = "C-4C50",
+                            Marca = "Königstein",
+                            Modelo = "KN-4C50",
                             NumeroSerie = "DEMO-0003",
                             Tipo = "CuatroColumnas"
                         },
@@ -188,8 +188,8 @@ namespace GestorElevadores.Api.Data.Migrations
                             CapacidadKg = 2700,
                             ClienteId = 3,
                             FechaInstalacion = new DateOnly(2026, 2, 14),
-                            Marca = "Cascos",
-                            Modelo = "C-P27",
+                            Marca = "Königstein",
+                            Modelo = "KN-P27",
                             NumeroSerie = "DEMO-0004",
                             Tipo = "Parking"
                         });

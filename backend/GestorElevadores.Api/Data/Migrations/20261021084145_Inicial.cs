@@ -126,8 +126,8 @@ namespace GestorElevadores.Api.Data.Migrations
                 {
                     { 1, 4000, 1, new DateOnly(2024, 3, 10), "Königstein", "KN-2C40", "DEMO-0001", "DosColumnas" },
                     { 2, 3000, 1, new DateOnly(2025, 6, 2), "Königstein", "KN-T30", "DEMO-0002", "Tijera" },
-                    { 3, 5000, 2, new DateOnly(2023, 11, 20), "Cascos", "C-4C50", "DEMO-0003", "CuatroColumnas" },
-                    { 4, 2700, 3, new DateOnly(2026, 2, 14), "Cascos", "C-P27", "DEMO-0004", "Parking" }
+                    { 3, 5000, 2, new DateOnly(2023, 11, 20), "Königstein", "KN-4C50", "DEMO-0003", "CuatroColumnas" },
+                    { 4, 2700, 3, new DateOnly(2026, 2, 14), "Königstein", "KN-P27", "DEMO-0004", "Parking" }
                 });
 
             migrationBuilder.InsertData(
